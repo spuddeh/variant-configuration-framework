@@ -1,0 +1,103 @@
+{
+  "modId": "JT_TidyYourTrash",
+  "displayName": "Japantown - Tidy Your Trash",
+  "description": "Configure the Japantown apartment makeover from an in-world overlay.",
+  "tabStyle": "Classic",
+  "tabs": [
+    {
+      "name": "Japantown Apartment",
+      "sections": [
+        {
+          "name": "Kitchen",
+          "rows": [
+            { "kind": "dropdown", "key": "kitchen_sink", "label": "Kitchen Sink Options",
+              "tooltip": "Change the kitchen sink state. (Only use the debug option if you have a conflict with another mod that edits the kitchen sink area)",
+              "nodeRef": "$/#JT_TidyYourTrash_Kitchen_Variants",
+              "options":  ["Sink", "No sink", "No sink (debug)"],
+              "variants": ["sink", "no_sink", "no_sink_debug"],
+              "default": 0 },
+            { "kind": "toggle", "key": "coffee_machine", "label": "Coffee Machine",
+              "tooltip": "Enable or disable the coffee machine in the kitchen.",
+              "nodeRef": "$/#JT_TidyYourTrash_Kitchen_Variants",
+              "variant": "coffee_machine", "default": true },
+            { "kind": "toggle", "key": "benchtop_clutter", "label": "Benchtop Clutter",
+              "tooltip": "Enable or disable the benchtop clutter in the kitchen.",
+              "nodeRef": "$/#JT_TidyYourTrash_Kitchen_Variants",
+              "variant": "benchtop_clutter", "default": true },
+            { "kind": "toggle", "key": "dirty_dishes", "label": "Dirty Dishes",
+              "tooltip": "Enable or disable the dirty dishes in the kitchen.",
+              "nodeRef": "$/#JT_TidyYourTrash_Kitchen_Variants",
+              "variant": "dirty_dishes", "default": true },
+            { "kind": "toggle", "key": "trash", "label": "Bottles around the bin",
+              "tooltip": "Enable or disable bottles around the bin.",
+              "nodeRef": "$/#JT_TidyYourTrash_Trash_Variants",
+              "variant": "trash", "default": true },
+            { "kind": "group", "label": "Interactions" },
+            { "kind": "toggle", "key": "nif_coffee", "label": "Coffee Machine Interaction",
+              "tooltip": "Enable or disable usage of the coffee machine. (Requires Native Interactions Framework + the NIF Support add-on.)",
+              "nifProject": "TidyYourTrash_JT_Coffee", "default": true }
+          ]
+        },
+        {
+          "name": "Living Room",
+          "rows": [
+            { "kind": "dropdown", "key": "lr_fan_light", "label": "Living room fan light",
+              "tooltip": "Change the living room fan light colour.",
+              "nodeRef": "$/#JT_TidyYourTrash_FanLight_Variants",
+              "options":  ["Warm", "Cool", "Candle", "Black Light", "Neon Blue", "Off"],
+              "variants": ["lr_warm", "lr_cool", "lr_candle", "lr_black_light", "lr_neon_blue", "lr_off"],
+              "default": 0 },
+            { "kind": "toggle", "key": "tea_set", "label": "Tea set",
+              "tooltip": "Enable or disable the tea set by the window.",
+              "nodeRef": "$/#JT_TidyYourTrash_TeaSet_Variants",
+              "variant": "tea_set", "default": true },
+            { "kind": "toggle", "key": "lr_fan", "label": "Fan",
+              "tooltip": "Enable or disable the living room ceiling fan.",
+              "nodeRef": "$/#JT_TidyYourTrash_FanLight_Variants",
+              "variant": "lr_fan", "default": true },
+            { "kind": "group", "label": "Interactions" },
+            { "kind": "toggle", "key": "nif_office_chair", "label": "Office Chair Interaction",
+              "tooltip": "Enable or disable usage of the office chair. (Requires Native Interactions Framework + the NIF Support add-on.)",
+              "nifProject": "TidyYourTrash_JT_Office_Chair", "default": true },
+            { "kind": "toggle", "key": "nif_tea_set", "label": "Tea Set Interaction",
+              "tooltip": "Enable or disable usage of the tea set. (Requires Native Interactions Framework + the NIF Support add-on.)",
+              "nifProject": "TidyYourTrash_JT_Tea_Set", "default": true }
+          ]
+        },
+        {
+          "name": "Bedroom",
+          "rows": [
+            { "kind": "dropdown", "key": "br_fan_light", "label": "Bedroom fan light",
+              "tooltip": "Change the bedroom fan light colour.",
+              "nodeRef": "$/#JT_TidyYourTrash_FanLight_Variants",
+              "options":  ["Warm", "Cool", "Candle", "Black Light", "Neon Blue", "Off"],
+              "variants": ["br_warm", "br_cool", "br_candle", "br_black_light", "br_neon_blue", "br_off"],
+              "default": 0 },
+            { "kind": "toggle", "key": "br_fan", "label": "Fan",
+              "tooltip": "Enable or disable the bedroom ceiling fan.",
+              "nodeRef": "$/#JT_TidyYourTrash_FanLight_Variants",
+              "variant": "br_fan", "default": true }
+          ]
+        },
+        {
+          "name": "Bathroom",
+          "rows": [
+            { "kind": "toggle", "key": "cleaning_supplies", "label": "Cleaning supplies",
+              "tooltip": "Enable or disable cleaning supplies in the bathroom.",
+              "nodeRef": "$/#JT_TidyYourTrash_CleaningSupplies_Variants",
+              "variant": "cleaning_supplies", "default": true }
+          ]
+        },
+        {
+          "name": "debug",
+          "rows": [
+            { "kind": "toggle", "key": "benchtop", "label": "Benchtop",
+              "tooltip": "Enable or disable the modified benchtop in the kitchen. (Only disable if you have a conflict with another mod that edits the kitchen)",
+              "nodeRef": "$/#JT_TidyYourTrash_Kitchen_Variants",
+              "variant": "benchtop", "default": true }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "modId": "H10_TidyYourTrash",
+  "displayName": "H10 - Tidy Your Trash",
+  "description": "Configure the H10 apartment makeover from an in-world overlay.",
+  "tabStyle": "Classic",
+  "tabs": [
+    {
+      "name": "H10 Apartment",
+      "sections": [
+        {
+          "name": "Lighting",
+          "rows": [
+            { "kind": "group", "label": "Colours" },
+            { "kind": "dropdown", "key": "ceiling_light", "label": "Ceiling Light",
+              "tooltip": "Change the ceiling light colour/temperature.",
+              "nodeRef": "$/#H10_TidyYourTrash_CeilingLights_Variants",
+              "options":  ["Cool", "Warm", "Candle", "Black Light", "Neon Blue", "Off"],
+              "variants": ["lights_cool", "lights_warm", "lights_candle", "lights_black_light", "lights_neon_blue", "lights_off"],
+              "default": 0 },
+            { "kind": "dropdown", "key": "fan_light", "label": "Fan Light",
+              "tooltip": "Change the fan light colour/temperature.",
+              "nodeRef": "$/#H10_TidyYourTrash_FanLights_Variants",
+              "options":  ["Cool", "Warm", "Candle", "Black Light", "Neon Blue", "Off"],
+              "variants": ["cool", "warm", "candle", "black_light", "neon_blue", "off"],
+              "default": 0 },
+            { "kind": "group", "label": "Switches & Fan" },
+            { "kind": "toggle", "key": "ceiling_light_switch", "label": "Light Switch (Ceiling Light)",
+              "tooltip": "Adds a light switch on the wall near the door to control the ceiling light.",
+              "nodeRef": "$/#H10_TidyYourTrash_CeilingLights_Variants",
+              "variant": "switch", "default": true },
+            { "kind": "toggle", "key": "fan_light_switch", "label": "Light Switch (Fan Light)",
+              "tooltip": "Adds a light switch on the wall near the bed to control the fan light.",
+              "nodeRef": "$/#H10_TidyYourTrash_FanLights_Variants",
+              "variant": "switch", "default": true },
+            { "kind": "toggle", "key": "ceiling_fan", "label": "Ceiling Fan",
+              "tooltip": "Toggles the ceiling fan. You will need to also set the fan lights to \"Off\".",
+              "nodeRef": "$/#H10_TidyYourTrash_FanLights_Variants",
+              "variant": "fan", "default": true }
+          ]
+        },
+        {
+          "name": "Coffee Nook",
+          "rows": [
+            { "kind": "toggle", "key": "coffee_machine", "label": "Coffee machine",
+              "tooltip": "Adds a coffee machine to the coffee nook.",
+              "nodeRef": "$/#h10_TidyYourTrash_CoffeeNook_Variants",
+              "variant": "coffee_machine", "default": true },
+            { "kind": "toggle", "key": "microwave_shelf", "label": "Microwave shelf",
+              "tooltip": "Adds a microwave shelf to the coffee nook.",
+              "nodeRef": "$/#h10_TidyYourTrash_CoffeeNook_Variants",
+              "variant": "microwave_shelf", "default": true },
+            { "kind": "group", "label": "Interactions" },
+            { "kind": "toggle", "key": "nif_coffee_machine", "label": "Coffee Machine Interaction",
+              "tooltip": "Add interaction capabilities to the coffee machine. (Requires Native Interactions Framework + the NIF Support add-on.)",
+              "nifProject": "TidyYourTrash_H10_CoffeeMachine", "default": true }
+          ]
+        },
+        {
+          "name": "Trash Can",
+          "rows": [
+            { "kind": "dropdown", "key": "trash_can", "label": "Trash Can Options",
+              "tooltip": "Change the trash can lid state or remove it entirely.",
+              "nodeRef": "$/#h10_TidyYourTrash_TrashCan_Variants",
+              "options":  ["Lid open", "Lid closed", "No lid", "No trash can"],
+              "variants": ["trash_can_lid_open", "trash_can_lid_closed", "trash_can_no_lid", "no_trash_can"],
+              "default": 0 },
+            { "kind": "toggle", "key": "surrounding_trash", "label": "Trash around the can",
+              "tooltip": "Adds trash items around the trash can.",
+              "nodeRef": "$/#h10_TidyYourTrash_TrashCan_Variants",
+              "variant": "surrounding_trash", "default": true },
+            { "kind": "toggle", "key": "trash_can_trash", "label": "Trash in the can",
+              "tooltip": "Adds trash items inside the trash can.",
+              "nodeRef": "$/#h10_TidyYourTrash_TrashCan_Variants",
+              "variant": "trash_can_trash", "default": true }
+          ]
+        },
+        {
+          "name": "Clutter",
+          "rows": [
+            { "kind": "dropdown", "key": "desk_clutter", "label": "Desk Clutter",
+              "tooltip": "Change the desk clutter option or remove it entirely.",
+              "nodeRef": "$/#H10_TidyYourTrash_DeskClutter_Variants",
+              "options":  ["Desk clutter 1", "Desk clutter 2", "No desk clutter"],
+              "variants": ["desk_clutter_1", "desk_clutter_2", "no_desk_clutter"],
+              "default": 0 },
+            { "kind": "dropdown", "key": "front_door_clutter", "label": "Front Door Clutter",
+              "tooltip": "Change the front door clutter option or remove it entirely.",
+              "nodeRef": "$/#h10_TidyYourTrash_FrontDoor_Variants",
+              "options":  ["Front door clutter 1", "Front door clutter 1 (Minimal)", "Front door clutter 2", "Front door clutter 2 (Minimal)", "No front door clutter"],
+              "variants": ["front_door_clutter_1", "front_door_clutter_1_minimal", "front_door_clutter_2", "front_door_clutter_2_minimal", "no_front_door_clutter"],
+              "default": 0 }
+          ]
+        },
+        {
+          "name": "Bathroom",
+          "rows": [
+            { "kind": "dropdown", "key": "washing_machine", "label": "Washing Machine",
+              "tooltip": "Enable the washing machine in the bathroom.",
+              "nodeRef": "$/#H10_TidyYourTrash_Bathroom_Variants",
+              "options":  ["Washing machine", "Washing machine (running)", "No washing machine"],
+              "variants": ["washing_machine", "washing_machine_running", "no_washing_machine"],
+              "default": 0 },
+            { "kind": "dropdown", "key": "dryer", "label": "Dryer",
+              "tooltip": "Enable the dryer in the bathroom.",
+              "nodeRef": "$/#H10_TidyYourTrash_Bathroom_Variants",
+              "options":  ["Dryer", "Dryer (running)", "No dryer"],
+              "variants": ["dryer", "dryer_running", "no_dryer"],
+              "default": 0 }
+          ]
+        },
+        {
+          "name": "Misc",
+          "rows": [
+            { "kind": "dropdown", "key": "bd_feed", "label": "BD Feed",
+              "tooltip": "Change the BD feed colour or remove it entirely.",
+              "nodeRef": "$/#H10_TidyYourTrash_General_Variants",
+              "options":  ["Default", "Bright", "Yellow", "Purple", "Red Orange", "Off"],
+              "variants": ["bd_feed_default", "bd_feed_bright", "bd_feed_yellow", "bd_feed_purple", "bd_feed_redOrange", "bd_feed_off"],
+              "default": 0 },
+            { "kind": "group", "label": "Vending Machine Wall Panel" },
+            { "kind": "dropdown", "key": "vending_panel", "label": "Wall Panel Behind Vending Machine",
+              "tooltip": "Adds a wall panel behind the vending machine. Only enable if you're using a mod to hide the default vending machine.",
+              "nodeRef": "$/#H10_TidyYourTrash_General_Variants",
+              "options":  ["Off", "Default", "Yellow", "Mustard", "Pink", "Purple", "Blue", "Light Blue", "Blue CP", "Teal", "Lime", "Green", "Light Green", "Black", "White"],
+              "variants": ["vending_panel_off", "vending_panel_default", "vending_panel_yellow", "vending_panel_mustard", "vending_panel_pink", "vending_panel_purple", "vending_panel_blue", "vending_panel_blue_light", "vending_panel_blue_cp", "vending_panel_teal", "vending_panel_lime", "vending_panel_green", "vending_panel_green_light", "vending_panel_black", "vending_panel_white"],
+              "default": 0 },
+            { "kind": "toggle", "key": "vending_smart_frame", "label": "Smart Frame Behind Vending Machine",
+              "tooltip": "Adds a Smart Frame to the wall panel behind the vending machine. Only enable if you're using a mod to hide the default vending machine.",
+              "nodeRef": "$/#H10_TidyYourTrash_General_Variants",
+              "variant": "vending_smart_frame", "default": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

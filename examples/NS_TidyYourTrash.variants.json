@@ -1,0 +1,112 @@
+{
+  "modId": "NS_TidyYourTrash",
+  "displayName": "Northside - Tidy Your Trash",
+  "description": "Configure the Northside apartment makeover from an in-world overlay.",
+  "tabStyle": "Classic",
+  "tabs": [
+    {
+      "name": "Northside Apartment",
+      "sections": [
+        {
+          "name": "Living Room",
+          "rows": [
+            { "kind": "dropdown", "key": "fan_light", "label": "Fan light",
+              "tooltip": "Change the colour of the fan light.",
+              "nodeRef": "$/#NS_TidyYourTrash_FanLights_Variants",
+              "options":  ["Warm", "Cool", "Candle", "Black Light", "Neon Blue", "Off"],
+              "variants": ["lr_warm", "lr_cool", "lr_candle", "lr_black_light", "lr_neon_blue", "lr_off"],
+              "default": 0 },
+            { "kind": "toggle", "key": "fan_light_switch", "label": "Fan Light Switch",
+              "tooltip": "Enable or disable the ceiling fan light switch on the wall.",
+              "nodeRef": "$/#NS_TidyYourTrash_FanLights_Variants",
+              "variant": "fan_light_switch", "default": true },
+            { "kind": "toggle", "key": "couch_lamp", "label": "Couch Lamp",
+              "tooltip": "Enable or disable the lamp on the floor next to the couch.",
+              "nodeRef": "$/#NS_TidyYourTrash_Lamp_Variants",
+              "variant": "couch_lamp", "default": true }
+          ]
+        },
+        {
+          "name": "Desk",
+          "rows": [
+            { "kind": "dropdown", "key": "bd_feed", "label": "BD Feed",
+              "tooltip": "Change the BD feed colour or remove it entirely.",
+              "nodeRef": "$/#NS_TidyYourTrash_BDFeed_Variants",
+              "options":  ["Default", "Bright", "Yellow", "Purple", "Red Orange", "Off"],
+              "variants": ["bd_feed_default", "bd_feed_bright", "bd_feed_yellow", "bd_feed_purple", "bd_feed_redOrange", "bd_feed_off"],
+              "default": 0 },
+            { "kind": "toggle", "key": "desk_lamp", "label": "Desk Lamp",
+              "tooltip": "Enable or disable the lamp on the desk.",
+              "nodeRef": "$/#NS_TidyYourTrash_Lamp_Variants",
+              "variant": "desk_lamp", "default": true }
+          ]
+        },
+        {
+          "name": "Bedroom",
+          "rows": [
+            { "kind": "toggle", "key": "bed_lamp", "label": "Bed Lamp",
+              "tooltip": "Enable or disable the lamp on the bedside table.",
+              "nodeRef": "$/#NS_TidyYourTrash_Lamp_Variants",
+              "variant": "bed_lamp", "default": true }
+          ]
+        },
+        {
+          "name": "Kitchenette",
+          "rows": [
+            { "kind": "toggle", "key": "coffee_machine", "label": "Coffee machine",
+              "tooltip": "Enable or disable the coffee machine on the counter.",
+              "nodeRef": "$/#NS_TidyYourTrash_CoffeeMachine_Variants",
+              "variant": "coffee_machine", "default": true },
+            { "kind": "group", "label": "Interactions" },
+            { "kind": "toggle", "key": "nif_coffee_machine", "label": "Coffee Machine Interaction",
+              "tooltip": "Enable or disable usage of the coffee machine. (Requires Native Interactions Framework + the NIF Support add-on.)",
+              "nifProject": "TidyYourTrash_NS_CoffeeMachine", "default": true }
+          ]
+        },
+        {
+          "name": "Trash",
+          "rows": [
+            { "kind": "toggle", "key": "takeout_boxes", "label": "Takeout boxes on top of the can",
+              "tooltip": "Enable or disable takeout boxes on top of the trash can.",
+              "nodeRef": "$/#NS_TidyYourTrash_TrashCan_Variants",
+              "variant": "takeout_boxes", "default": true },
+            { "kind": "toggle", "key": "trash_can_trash", "label": "Trash in the can",
+              "tooltip": "Enable or disable visible trash inside the can.",
+              "nodeRef": "$/#NS_TidyYourTrash_TrashCan_Variants",
+              "variant": "trash_can_trash", "default": true },
+            { "kind": "toggle", "key": "trash_bag", "label": "Trash bag next to the can",
+              "tooltip": "Enable or disable the trash bag next to the can.",
+              "nodeRef": "$/#NS_TidyYourTrash_TrashCan_Variants",
+              "variant": "trash_bag", "default": true },
+            { "kind": "toggle", "key": "trash_can", "label": "Trash can",
+              "tooltip": "Enable or disable the trash can itself.",
+              "nodeRef": "$/#NS_TidyYourTrash_TrashCan_Variants",
+              "variant": "trash_can", "default": true }
+          ]
+        },
+        {
+          "name": "Stash",
+          "rows": [
+            { "kind": "toggle", "key": "stash_lamp", "label": "Stash Lamp",
+              "tooltip": "Enable or disable the lamp on the bench in the stash.",
+              "nodeRef": "$/#NS_TidyYourTrash_Lamp_Variants",
+              "variant": "stash_lamp", "default": true },
+            { "kind": "toggle", "key": "cleaning_tools", "label": "Cleaning supplies",
+              "tooltip": "Enable or disable cleaning supplies in the stash area.",
+              "nodeRef": "$/#NS_TidyYourTrash_CleaningTools_Variants",
+              "variant": "cleaning_tools", "default": true }
+          ]
+        },
+        {
+          "name": "Misc",
+          "rows": [
+            { "kind": "toggle", "key": "ceiling_fan", "label": "Ceiling Fan",
+              "tooltip": "Toggles the ceiling fan. You will need to also set the fan lights to \"Off\".",
+              "nodeRef": "$/#NS_TidyYourTrash_CeilingFan_Variants",
+              "variant": "ceiling_fan", "default": true }
+          ]
+        }
+      ]
+    }
+  ]
+}
